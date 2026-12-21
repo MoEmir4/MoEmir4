@@ -49,3 +49,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Current Focus
+
+Building practical projects in SQL, Python and Sports Analytics.
